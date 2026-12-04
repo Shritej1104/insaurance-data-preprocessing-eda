@@ -45,3 +45,7 @@ jupyter notebook insurance_eda.ipynb
 ## Changelog
 
 - Dec 2026: fixed a cell that converted the whole table to integers, which truncated BMI before categorisation and rounded charges; it now converts only the 0/1 dummy columns. Results above come from the re-run notebook. Figures regenerated from the data.
+
+## Licence
+
+MIT for the code — see [LICENSE](LICENSE). The dataset is not covered; see its Kaggle page.
